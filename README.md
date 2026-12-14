@@ -49,36 +49,36 @@ Para agregar o cambiar una captura:
 
 Si cambias `style.css` o `app.js`, sube el número de `?v=4` en sus referencias de `index.html` (y de `style.css` en `404.html`) para que los navegadores descarguen la versión nueva.
 
-## Publicar en Cloudflare Pages (con GitHub)
+## Sitio publicado
 
-El repositorio ya está preparado: la raíz contiene `README.md`, `.gitignore` y `dist/`.
+La página está en **<https://snoot-ports.pages.dev/>**, en el proyecto `snoot-ports` de Cloudflare Pages.
 
-En el [panel de Cloudflare](https://dash.cloudflare.com/), abre **Workers & Pages → Create application → Pages → Import an existing Git repository**. Conecta GitHub, autoriza el acceso al repositorio `snoot-ports` y selecciónalo. Si la interfaz muestra primero las opciones de Workers, busca el enlace **Pages** o **Continue to Pages**.
+Se publicó con Wrangler, la herramienta de Cloudflare para la terminal, mediante carga directa (*Direct Upload*). Por eso **un `git push` no actualiza la web**: después de guardar los cambios en GitHub hay que volver a publicar la carpeta `dist`.
 
-Usa estos valores:
+### Publicar una actualización
 
-| Campo | Valor |
-| --- | --- |
-| Production branch | `main` |
-| Framework preset | `None` |
-| Build command | `exit 0` |
-| Build output directory | `dist` |
-| Root directory | Vacío (raíz del repositorio) |
-| Environment variables | Ninguna |
-
-Selecciona **Save and Deploy**. Cloudflare asignará una dirección terminada en `pages.dev`; `exit 0` solo termina el paso de compilación, porque los archivos ya están listos.
-
-Después del primer despliegue, cambia en `dist/index.html` el valor de `og:image` por la dirección completa de la imagen (por ejemplo `https://snoot-ports.pages.dev/assets/og-image.jpg`): algunas redes sociales no aceptan rutas relativas para la vista previa.
-
-Cada `git push` a `main` vuelve a publicar la página automáticamente:
+En esta computadora, Node.js portátil está en `C:\Users\Admin\tools\node-v26.15.0-win-x64` y Wrangler ya tiene permiso para usar Pages en tu cuenta. Desde la carpeta del proyecto, en Git Bash:
 
 ```bash
+export PATH="/c/Users/Admin/tools/node-v26.15.0-win-x64:$PATH"
 git add .
 git commit -m "Actualizar catálogo de ports"
 git push
+wrangler pages deploy dist --project-name snoot-ports --branch main
 ```
 
-Referencias: [integración con Git](https://developers.cloudflare.com/pages/get-started/git-integration/), [configuración de compilación](https://developers.cloudflare.com/pages/configuration/build-configuration/) y [cabeceras con `_headers`](https://developers.cloudflare.com/pages/configuration/headers/).
+En PowerShell, la primera línea es `$env:Path = "C:\Users\Admin\tools\node-v26.15.0-win-x64;" + $env:Path`.
+
+Si Wrangler pide iniciar sesión de nuevo, usa `wrangler login --scopes account:read user:read pages:write`. Así solo pide permiso para Pages, sin facturación ni otros servicios.
+
+### Si prefieres que cada `git push` publique solo
+
+Un proyecto creado por carga directa no se puede conectar después a GitHub. Hay dos caminos:
+
+- **Crear un proyecto nuevo con la integración de GitHub** en el [panel de Cloudflare](https://dash.cloudflare.com/): **Workers & Pages → Create application → Pages → Import an existing Git repository**, con la rama `main`, el comando de compilación `exit 0` y el directorio de salida `dist`. El nombre `snoot-ports` ya está ocupado por el proyecto actual: o se borra primero (la dirección deja de funcionar hasta el nuevo despliegue), o el nuevo proyecto usa otro nombre y otra dirección `pages.dev`.
+- **Agregar una GitHub Action** que ejecute `wrangler pages deploy` en cada `push`. Necesita un token de la API de Cloudflare con permiso de Pages y el ID de la cuenta, guardados como secretos del repositorio.
+
+Referencias: [carga directa](https://developers.cloudflare.com/pages/get-started/direct-upload/), [integración con Git](https://developers.cloudflare.com/pages/get-started/git-integration/) y [cabeceras con `_headers`](https://developers.cloudflare.com/pages/configuration/headers/).
 
 ## Créditos de los recursos
 
