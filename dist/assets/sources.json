@@ -1,0 +1,289 @@
+{
+  "attribution": "Juego original, arte, historia y música: Cavemanon y colaboradores. Ports y capturas de consola: Pako Tako.",
+  "license": "CC-BY-SA 4.0 for original game assets, AGPLv3 for original game code",
+  "license_url": "https://git.cavemanon.xyz/Cavemanon/SnootGame/src/branch/master/LICENSE",
+  "processing": "Las capturas e ilustraciones se convirtieron a WebP y se redimensionaron para la web; original_file indica el nombre del archivo de origen. Las fuentes DM Sans y Space Grotesk se incluyen como subconjunto latino en WOFF2 (SIL Open Font License 1.1).",
+  "assets": [
+    {
+      "files": [
+        "shots/ps1-titulo-320.webp"
+      ],
+      "original_file": "titulo.png",
+      "source": "https://raw.githubusercontent.com/FranciscoCV2707/snoot-game-ps1/main/docs/img/titulo.png",
+      "type": "PS1 port screenshot"
+    },
+    {
+      "files": [
+        "shots/ps1-escena-320.webp"
+      ],
+      "original_file": "escena.png",
+      "source": "https://raw.githubusercontent.com/FranciscoCV2707/snoot-game-ps1/main/docs/img/escena.png",
+      "type": "PS1 port screenshot"
+    },
+    {
+      "files": [
+        "shots/ps2-menu-640.webp"
+      ],
+      "original_file": "ps2-menu.png",
+      "source": "https://raw.githubusercontent.com/FranciscoCV2707/snoot-game-ps2/main/docs/img/ps2-menu.png",
+      "type": "port screenshot"
+    },
+    {
+      "files": [
+        "shots/ps2-escena-1-640.webp"
+      ],
+      "original_file": "ps2-escena-1.png",
+      "source": "https://raw.githubusercontent.com/FranciscoCV2707/snoot-game-ps2/main/docs/img/ps2-escena-1.png",
+      "type": "port screenshot"
+    },
+    {
+      "files": [
+        "shots/psp-menu-480.webp"
+      ],
+      "original_file": "psp-menu.png",
+      "source": "https://raw.githubusercontent.com/FranciscoCV2707/snoot-game-psp/main/docs/img/psp-menu.png",
+      "type": "port screenshot"
+    },
+    {
+      "files": [
+        "shots/psp-escena-1-480.webp"
+      ],
+      "original_file": "psp-escena-1.png",
+      "source": "https://raw.githubusercontent.com/FranciscoCV2707/snoot-game-psp/main/docs/img/psp-escena-1.png",
+      "type": "port screenshot"
+    },
+    {
+      "files": [
+        "shots/vita-menu-640.webp",
+        "shots/vita-menu-960.webp"
+      ],
+      "original_file": "vita-menu.png",
+      "source": "https://raw.githubusercontent.com/FranciscoCV2707/snoot-game-psp-vita/main/docs/img/vita-menu.png",
+      "type": "port screenshot"
+    },
+    {
+      "files": [
+        "snoot-band-720.webp",
+        "snoot-band-1280.webp"
+      ],
+      "original_file": "snoot-band.webp",
+      "source": "https://git.cavemanon.xyz/Cavemanon/SnootGame/raw/branch/master/game/images/cgs/fang%20band%20playing.webp",
+      "type": "official HD illustration without UI"
+    },
+    {
+      "files": [
+        "fang-happy.webp"
+      ],
+      "original_file": "fang-happy.webp",
+      "source": "https://git.cavemanon.xyz/Cavemanon/SnootGame/raw/branch/master/game/images/fang/basic%20set/fang%20happy.webp",
+      "type": "official transparent character art"
+    },
+    {
+      "files": [
+        "shots/ps3-menu-640.webp",
+        "shots/ps3-menu-1280.webp"
+      ],
+      "original_file": "ps3-menu.jpg",
+      "source": "https://raw.githubusercontent.com/FranciscoCV2707/snoot-game-ps3/main/docs/img/ps3-menu.jpg",
+      "type": "port screenshot"
+    },
+    {
+      "files": [
+        "shots/ps3-escena-1-640.webp",
+        "shots/ps3-escena-1-1280.webp"
+      ],
+      "original_file": "ps3-escena-1.jpg",
+      "source": "https://raw.githubusercontent.com/FranciscoCV2707/snoot-game-ps3/main/docs/img/ps3-escena-1.jpg",
+      "type": "port screenshot"
+    },
+    {
+      "files": [
+        "shots/ps4-menu-640.webp",
+        "shots/ps4-menu-1280.webp"
+      ],
+      "original_file": "ps4-menu.jpg",
+      "source": "https://raw.githubusercontent.com/FranciscoCV2707/snoot-game-ps4/main/docs/img/ps4-menu.jpg",
+      "type": "port screenshot"
+    },
+    {
+      "files": [
+        "shots/ps4-escena-1-640.webp",
+        "shots/ps4-escena-1-1280.webp"
+      ],
+      "original_file": "ps4-escena-1.jpg",
+      "source": "https://raw.githubusercontent.com/FranciscoCV2707/snoot-game-ps4/main/docs/img/ps4-escena-1.jpg",
+      "type": "port screenshot"
+    },
+    {
+      "files": [
+        "shots/ps5-menu-640.webp",
+        "shots/ps5-menu-1280.webp"
+      ],
+      "original_file": "ps5-menu.jpg",
+      "source": "https://raw.githubusercontent.com/FranciscoCV2707/snoot-game-ps5/main/docs/img/ps5-menu.jpg",
+      "type": "port screenshot (PS5 captured on PC matching its data profile)"
+    },
+    {
+      "files": [
+        "shots/ps5-escena-1-640.webp",
+        "shots/ps5-escena-1-1280.webp"
+      ],
+      "original_file": "ps5-escena-1.jpg",
+      "source": "https://raw.githubusercontent.com/FranciscoCV2707/snoot-game-ps5/main/docs/img/ps5-escena-1.jpg",
+      "type": "port screenshot (PS5 captured on PC matching its data profile)"
+    },
+    {
+      "files": [
+        "fang-icon.png",
+        "../apple-touch-icon.png"
+      ],
+      "original_file": "fang-icon.png",
+      "source": "https://git.cavemanon.xyz/Cavemanon/SnootGame/raw/branch/master/game/gui/window_icon.png",
+      "type": "Original Snoot Game window icon, resized to 96 px; header, footer and Apple touch icon (180 px on an amber background)"
+    },
+    {
+      "files": [
+        "../favicon.ico"
+      ],
+      "original_file": "fang-favicon.ico",
+      "source": "https://git.cavemanon.xyz/Cavemanon/SnootGame/raw/branch/master/game/gui/icon.ico",
+      "type": "Original Snoot Game application icon, resized to 16, 32 and 48 px; browser favicon"
+    },
+    {
+      "files": [
+        "sony-consoles.svg"
+      ],
+      "original_file": "sony-consoles.svg",
+      "type": "Original vector UI icons drawn for this site; stylized console hardware silhouettes for PS1, PS2, PS3, PS4, PS5, PSP, PSP Go and PS Vita",
+      "source": "Created for Snoot Ports"
+    },
+    {
+      "files": [
+        "og-image.jpg"
+      ],
+      "type": "Social preview image (1200x630) composed for this site from fang-happy.webp and the site fonts",
+      "source": "Created for Snoot Ports"
+    }
+  ],
+  "ports": [
+    {
+      "platform": "ps1",
+      "repository": "https://github.com/FranciscoCV2707/snoot-game-ps1",
+      "release_url": "https://github.com/FranciscoCV2707/snoot-game-ps1/releases/tag/v1.0",
+      "version": "v1.0",
+      "date": "2026-10-11T06:26:54Z",
+      "downloads": [
+        {
+          "name": "SnootGamePS1-v1.0.zip",
+          "url": "https://github.com/FranciscoCV2707/snoot-game-ps1/releases/download/v1.0/SnootGamePS1-v1.0.zip"
+        }
+      ],
+      "release_notes": "Primera versión completa del port de **Snoot Game** (Cavemanon) a la PlayStation original, en español.\n\n## Qué incluye\n- La historia completa, las **4 rutas con sus finales** y los **10 capítulos extra** (14,691 líneas de diálogo, traducción oficial al español).\n- Título, Continuar, Capítulos extra, Galería y Opciones (volumen de música y efectos).\n- **3 ranuras de guardado** y progreso en la memory card.\n- Saltar texto ya leído con **R1**; pausa con **Start**.\n- Música, ambientes y efectos; transiciones y animaciones como en el original.\n- Chat del capítulo 4, créditos finales y teclado en pantalla para el mensaje del capítulo 13D.\n\n## Cómo jugar\n1. Descarga `SnootGamePS1-v1.0.zip` y descomprímelo.\n2. Abre `snoot_game.cue` (no el `.bin`) en un emulador. Recomendado: [DuckStation](https://www.duckstation.org/) con una BIOS de PlayStation.\n3. Para guardar se necesita una memory card en la ranura 1.\n\n**Consola real:** graba el `.cue` en un CD-R (Disc-at-Once, 4x u 8x). La consola necesita chip o un método para arrancar copias.\n\n> ⚠️ En PS2 con **POPStarter** (`.VCD`) todavía no funciona: se queda en la pantalla de inicio.\n\n## Controles\n| Botón | Acción |\n|---|---|\n| ✕ | Avanzar / aceptar |\n| ◯ | Volver |\n| Start | Pausa (guardar, cargar, opciones, saltar texto leído, salir al título) |\n| R1 | Saltar texto ya leído |\n| □ | Ocultar la caja de texto |\n| Cruceta | Elegir |\n\n## Licencias\nSnoot Game es de Cavemanon: código bajo AGPLv3 y arte, música y textos bajo CC-BY-SA 4.0 ([original](https://git.cavemanon.xyz/Cavemanon/SnootGame)). El zip incluye los textos de licencia y las atribuciones en la carpeta `LICENCIAS`. Proyecto de fans, sin relación oficial con Cavemanon ni con Sony.\n\nPort de PS1 hecho por **Pako Tako**.\n"
+    },
+    {
+      "platform": "ps2",
+      "repository": "https://github.com/FranciscoCV2707/snoot-game-ps2",
+      "release_url": "https://github.com/FranciscoCV2707/snoot-game-ps2/releases/tag/v1.1.0",
+      "version": "v1.1.0",
+      "date": "2026-12-06T03:19:38Z",
+      "downloads": [
+        {
+          "name": "SHA256SUMS-v1.1.0.txt",
+          "url": "https://github.com/FranciscoCV2707/snoot-game-ps2/releases/download/v1.1.0/SHA256SUMS-v1.1.0.txt"
+        },
+        {
+          "name": "SnootGame-PS2-USB-v1.1.0.zip",
+          "url": "https://github.com/FranciscoCV2707/snoot-game-ps2/releases/download/v1.1.0/SnootGame-PS2-USB-v1.1.0.zip"
+        },
+        {
+          "name": "SnootGame-PS2-v1.1.0.iso",
+          "url": "https://github.com/FranciscoCV2707/snoot-game-ps2/releases/download/v1.1.0/SnootGame-PS2-v1.1.0.iso"
+        }
+      ],
+      "release_notes": "## Descarga\n\n| Archivo | Para qué |\n|---|---|\n| `SnootGame-PS2-v1.1.0.iso` | Open PS2 Loader, PCSX2 o grabar en disco |\n| `SnootGame-PS2-USB-v1.1.0.zip` | Memoria USB con FreeMcBoot + uLaunchELF |\n| `SHA256SUMS-v1.1.0.txt` | Sumas para comprobar las descargas |\n\n## Novedades\n\n- Los cambios de escena ya no muestran una pantalla rota (el menú repetido en 4 con colores raros).\n- En los fundidos a negro los personajes ya no salen con cajas negras ni se salen de la imagen.\n- La caja de diálogo, el nombre y el texto se desvanecen juntos; los personajes ya no quedan oscurecidos detrás de la caja.\n- Fang ya muestra la cabeza (y no los pies) en la escena con Trish del capítulo 1 y en el final 1.\n- Datos regenerados desde el juego original.\n\nSi vienes de la v1.0.0 en USB, **reemplaza la carpeta `SNOOT` completa**. Las partidas guardadas a mitad de capítulo pueden cargar raro; mejor empezar de nuevo o usar la selección de capítulo.\n\n## Instalación\n\n**USB:** extrae el ZIP, copia la carpeta `SNOOT` a la raíz de una memoria USB FAT32 y ejecuta `mass:/SNOOT/snoot.elf` desde uLaunchELF.\n\n**OPL:** copia la ISO a la carpeta `DVD` de tu USB o disco duro y ábrela desde Open PS2 Loader.\n\n**PCSX2:** abre la ISO desde **Sistema → Iniciar archivo**.\n\nLas partidas se guardan en la Memory Card de la ranura 1. Español es el único idioma incluido y las imágenes opcionales están activadas.\n\n## Qué incluye\n\n- Historia completa con las cuatro rutas y los capítulos extra, compilada desde el código fuente original de Snoot Game.\n- Arte a 640×360 en 16:9, música Ogg Vorbis a 60 fps, teléfono y teclado del capítulo 13D adaptados al mando.\n- Guardado en Memory Card con ícono propio, galería y opciones.\n\n## Estado\n\nBuild del 5 de diciembre de 2026, generado desde el código de este repositorio. Revisado en PCSX2 con la ruta 1 completa avanzando sola, cuadro por cuadro en las transiciones. Todavía falta validarlo en una PS2 física.\n\nPort no oficial, sin afiliación con Cavemanon ni Sony. El juego original pertenece a Cavemanon y colaboradores; consulta `CREDITS.md` y `LICENCIAS.md` dentro del ZIP.\n\n"
+    },
+    {
+      "platform": "ps3",
+      "repository": "https://github.com/FranciscoCV2707/snoot-game-ps3",
+      "release_url": "https://github.com/FranciscoCV2707/snoot-game-ps3/releases/tag/v1.0.0",
+      "version": "v1.0.0",
+      "date": "2026-12-06T19:12:05Z",
+      "downloads": [
+        {
+          "name": "SHA256SUMS-v1.0.0.txt",
+          "url": "https://github.com/FranciscoCV2707/snoot-game-ps3/releases/download/v1.0.0/SHA256SUMS-v1.0.0.txt"
+        },
+        {
+          "name": "SnootGame-PS3-v1.0.0.pkg",
+          "url": "https://github.com/FranciscoCV2707/snoot-game-ps3/releases/download/v1.0.0/SnootGame-PS3-v1.0.0.pkg"
+        }
+      ],
+      "release_notes": "## Descarga\n\n| Archivo | Para qué |\n|---|---|\n| `SnootGame-PS3-v1.0.0.pkg` | PS3 con CFW o PS3HEN, o RPCS3 |\n| `SHA256SUMS-v1.0.0.txt` | Suma para comprobar la descarga |\n\n## Instalación\n\n**PS3:** copia el `.pkg` a una memoria USB FAT32 e instálalo desde *Package Manager* en el XMB. Aparece como **Snoot Game** (`SNOT00001`).\n\n**RPCS3:** instala el paquete con **File → Install Packages/Raps** (o arrastrándolo a la ventana) y ábrelo desde la lista de juegos.\n\nLos datos del juego van dentro del paquete. Español es el único idioma incluido y las imágenes opcionales están activadas.\n\n## Qué incluye\n\n- Historia completa con las cuatro rutas y los capítulos extra, compilada desde el código fuente original de Snoot Game.\n- Arte a 1280×720 con las pantallas del original (menú, opciones, galería, extras).\n- La caja de diálogo, el nombre y el texto se desvanecen juntos en los cambios de escena.\n- Teléfono y teclado del capítulo 13D adaptados al mando; guardado de partidas, galería y opciones.\n\n## Estado\n\nPrimera versión. Revisada en RPCS3 (firmware 4.93) con la ruta 1 completa, cuadro por cuadro en las transiciones. Incluye el arreglo de los cambios de escena en que los personajes salían con la imagen de la caja de diálogo y la caja con letras revueltas. Todavía falta validarla en una PS3 física.\n\nPort no oficial, sin afiliación con Cavemanon ni Sony. El juego original pertenece a Cavemanon y colaboradores; consulta `CREDITS.md` y `docs/licencias.md` en el repositorio.\n"
+    },
+    {
+      "platform": "ps4",
+      "repository": "https://github.com/FranciscoCV2707/snoot-game-ps4",
+      "release_url": "https://github.com/FranciscoCV2707/snoot-game-ps4/releases/tag/v1.0.0",
+      "version": "v1.0.0",
+      "date": "2026-12-06T19:14:10Z",
+      "downloads": [
+        {
+          "name": "SHA256SUMS-v1.0.0.txt",
+          "url": "https://github.com/FranciscoCV2707/snoot-game-ps4/releases/download/v1.0.0/SHA256SUMS-v1.0.0.txt"
+        },
+        {
+          "name": "SnootGame-PS4-v1.0.0.pkg",
+          "url": "https://github.com/FranciscoCV2707/snoot-game-ps4/releases/download/v1.0.0/SnootGame-PS4-v1.0.0.pkg"
+        }
+      ],
+      "release_notes": "## Descarga\n\n| Archivo | Para qué |\n|---|---|\n| `SnootGame-PS4-v1.0.0.pkg` | PS4 con GoldHEN o PPPwn |\n| `SHA256SUMS-v1.0.0.txt` | Suma para comprobar la descarga |\n\n## Instalación\n\n**PS4:** copia el `.pkg` a una memoria USB exFAT e instálalo desde *Settings → GoldHEN → Package Installer*, o envíalo con Remote PKG Installer.\n\nLos datos del juego van dentro del paquete; las partidas se guardan en `/data/snoot/save`. Español es el único idioma incluido y las imágenes opcionales están activadas.\n\n## Qué incluye\n\n- Historia completa con las cuatro rutas y los capítulos extra, compilada desde el código fuente original de Snoot Game.\n- Arte a 1920×1080 con las pantallas del original (menú, opciones, galería, extras).\n- La caja de diálogo, el nombre y el texto se desvanecen juntos en los cambios de escena.\n- Teléfono y teclado del capítulo 13D adaptados al mando; guardado de partidas, galería y opciones.\n\n## Estado\n\nPrimera versión. Revisada en shadPS4 con la ruta 1 completa, cuadro por cuadro en las transiciones, y con los menús de guardar y cargar. Todavía falta validarla en una PS4 física.\n\nPort no oficial, sin afiliación con Cavemanon ni Sony. El juego original pertenece a Cavemanon y colaboradores; consulta `CREDITS.md` y `docs/licencias.md` en el repositorio.\n"
+    },
+    {
+      "platform": "ps5",
+      "repository": "https://github.com/FranciscoCV2707/snoot-game-ps5",
+      "release_url": "https://github.com/FranciscoCV2707/snoot-game-ps5/releases/tag/v0.1.0",
+      "version": "v0.1.0",
+      "date": "2026-12-06T19:15:35Z",
+      "downloads": [
+        {
+          "name": "SHA256SUMS-v0.1.0.txt",
+          "url": "https://github.com/FranciscoCV2707/snoot-game-ps5/releases/download/v0.1.0/SHA256SUMS-v0.1.0.txt"
+        },
+        {
+          "name": "SnootGame-PS5-homebrew-v0.1.0.zip",
+          "url": "https://github.com/FranciscoCV2707/snoot-game-ps5/releases/download/v0.1.0/SnootGame-PS5-homebrew-v0.1.0.zip"
+        }
+      ],
+      "release_notes": "> **Versión preliminar, sin probar en consola.** No hay un emulador de PS5 que ejecute homebrew. El port se verificó en PC con el mismo perfil de datos y resolución que usa la PS5. Si lo pruebas en una PS5, los reportes son bienvenidos.\n\n## Descarga\n\n| Archivo | Para qué |\n|---|---|\n| `SnootGame-PS5-homebrew-v0.1.0.zip` | ELF, datos del juego y carpeta homebrew con icono |\n| `SHA256SUMS-v0.1.0.txt` | Suma para comprobar la descarga |\n\n## Instalación\n\nNecesitas una PS5 con firmware vulnerable y el cargador `elfldr` (puerto 9021). Extrae el ZIP y:\n\n1. Copia la carpeta `data/snoot` a `/data/snoot/` de la PS5 por FTP.\n2. Abre el juego por red con `nc -q0 <IP_PS5> 9021 < snoot_ps5.elf`, o copia la carpeta `SNOT00001` a `/data/homebrew/` para abrirlo con icono desde un lanzador homebrew (websrv, Nativehbl, ProsperoStore, Itemzflow).\n\nNo incluye un `.pkg` instalable; `LEEME.txt` dentro del ZIP explica las opciones. Las partidas se guardan en `/data/snoot/save`.\n\n## Qué incluye\n\n- Historia completa con las cuatro rutas y los capítulos extra, compilada desde el código fuente original de Snoot Game.\n- Arte a 1920×1080 con las pantallas del original (menú, opciones, galería, extras).\n- La caja de diálogo, el nombre y el texto se desvanecen juntos en los cambios de escena.\n- Teléfono y teclado del capítulo 13D adaptados al DualSense.\n\nPort no oficial, sin afiliación con Cavemanon ni Sony. El juego original pertenece a Cavemanon y colaboradores; consulta `CREDITOS.txt` y `LICENCIAS.txt` dentro del ZIP.\n"
+    },
+    {
+      "platform": "psp",
+      "repository": "https://github.com/FranciscoCV2707/snoot-game-psp",
+      "release_url": "https://github.com/FranciscoCV2707/snoot-game-psp/releases/tag/v1.1.0",
+      "version": "v1.1.0",
+      "date": "2026-12-06T03:17:42Z",
+      "downloads": [
+        {
+          "name": "SnootGame-PSP-PSPGo-v1.1.0.zip",
+          "url": "https://github.com/FranciscoCV2707/snoot-game-psp/releases/download/v1.1.0/SnootGame-PSP-PSPGo-v1.1.0.zip"
+        }
+      ],
+      "release_notes": "## Descarga\n\nDescarga `SnootGame-PSP-PSPGo-v1.1.0.zip`. Incluye el EBOOT, los datos completos del juego, los avisos de licencia y un archivo de checksums.\n\n## Novedades\n\n- La caja de diálogo, el nombre y el texto ahora se desvanecen juntos en cada cambio de escena; los personajes ya no quedan oscurecidos detrás de la caja.\n- Los cambios de escena se funden como en el juego original.\n- El audio va siempre incluido en el ejecutable.\n- Datos regenerados desde el juego original.\n\n## Instalación\n\n1. Extrae el ZIP.\n2. Copia la carpeta `PSP/GAME/SNOOT` a la raíz de la Memory Stick (`ms0:`). En PSP Go también puedes instalarla en la memoria interna (`ef0:`).\n3. Si tenías una versión anterior, **reemplaza la carpeta `DATA` completa**.\n4. Abre Snoot Game desde el menú **Juegos**.\n\nLas partidas guardadas a mitad de capítulo de versiones anteriores pueden cargar raro; mejor empezar de nuevo o usar la selección de capítulo. Los finales, la galería y el texto leído se conservan.\n\n## Estado\n\nRevisado en PPSSPP con la ruta 1 completa; todavía falta validarlo en PSP y PSP Go físicas. Fuente: https://github.com/FranciscoCV2707/snoot-game-psp\n"
+    },
+    {
+      "platform": "psp-vita",
+      "repository": "https://github.com/FranciscoCV2707/snoot-game-psp-vita",
+      "release_url": "https://github.com/FranciscoCV2707/snoot-game-psp-vita/releases/tag/v0.2.0",
+      "version": "v0.2.0",
+      "date": "2026-12-06T03:19:07Z",
+      "downloads": [
+        {
+          "name": "SnootGame-PSVita-v0.2.0.zip",
+          "url": "https://github.com/FranciscoCV2707/snoot-game-psp-vita/releases/download/v0.2.0/SnootGame-PSVita-v0.2.0.zip"
+        }
+      ],
+      "release_notes": "## Descarga\n\nDescarga `SnootGame-PSVita-v0.2.0.zip`. Incluye `snoot.vpk`, los datos completos del juego, los avisos de licencia y `SHA256SUMS.json`.\n\n## Novedades\n\n- La caja de diálogo, el nombre y el texto se desvanecen juntos en cada cambio de escena; los personajes ya no quedan oscurecidos detrás de la caja.\n- Los cambios de escena se funden como en el juego original.\n- Fang ya muestra la cabeza (y no los pies) en la escena con Trish del capítulo 1 y en el final 1.\n- Imágenes del celular y del foro corregidas; datos regenerados desde el juego original.\n\n## Instalación\n\n1. Instala `snoot.vpk` con VitaShell o Vita3K.\n2. Copia el contenido de `DATA/` a `ux0:data/snoot/`. Si tenías una versión anterior, **borra primero los datos viejos y reemplázalos completos**.\n3. Inicia el juego. Las partidas se guardan en `ux0:data/snoot/save/`.\n\nLas partidas guardadas a mitad de capítulo de versiones anteriores pueden cargar raro; mejor empezar de nuevo o usar la selección de capítulo. Los finales, la galería y el texto leído se conservan.\n\n## Estado\n\nRevisado en Vita3K con la ruta 1 completa; todavía falta validarlo en una PS Vita real. Fuente: https://github.com/FranciscoCV2707/snoot-game-psp-vita\n"
+    }
+  ],
+  "note": "No Nintendo or Xbox repositories found among public repos. No claims about their absence beyond public repo list."
+}
